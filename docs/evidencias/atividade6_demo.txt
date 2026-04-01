@@ -1,0 +1,3 @@
+Printing PDF
+Printing HTML
+Printing MARKDOWN

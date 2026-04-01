@@ -1,0 +1,13 @@
+Nota fiscal com imposto
+--- NOTA FISCAL ---
+Cliente: Maria
+Valor: R$ 1200.0
+Tipo: Com imposto
+---------------------
+Enviando email para: maria@email.com
+Conteúdo:
+--- NOTA FISCAL ---
+Cliente: Maria
+Valor: R$ 1200.0
+Tipo: Com imposto
+---------------------

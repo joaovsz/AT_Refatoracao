@@ -1,0 +1,3 @@
+Sending EMAIL: Seu pedido foi enviado.
+Sending SMS: Seu código de verificação é 1234.
+Sending PUSH: Você recebeu um novo alerta.

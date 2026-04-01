@@ -1,0 +1,3 @@
+Usuário: João
+Email: joao@email.com
+Total de endereços: 2

@@ -1,0 +1,3 @@
+Regular: 100.0
+Premium + feriado: 85.0
+VIP + feriado: 80.0
